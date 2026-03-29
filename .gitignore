@@ -1,0 +1,18 @@
+# SBCL
+*.fasl
+*.dx64fsl
+
+# Build
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Data (test data may be large)
+data/
+*.parquet
